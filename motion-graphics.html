@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Stunning 3D title sequences, visual effects, and custom motion designs created by Sandun Vidanage.">
+    <title>Motion Graphics Portfolio | Sandun Vidanage</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@400;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css?v=105">
+</head>
+<body class="textured-page">
+
+  <!-- Ambient Glowing Blobs -->
+  <div class="ambient-container">
+    <div class="glow-blob blob-1"></div>
+    <div class="glow-blob blob-2"></div>
+    <div class="glow-blob blob-3"></div>
+  </div>
+  <div class="grid-overlay"></div>
+
+  <!-- Header Navigation -->
+  <header class="navbar" id="navbar">
+    <a href="index.html" class="logo">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+        <polygon points="23 7 16 12 23 17 23 7"></polygon>
+        <rect x="1" y="5" width="15" height="14" rx="2" ry="2"></rect>
+      </svg>
+      Sandun<span>.</span>Vidanage
+    </a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html#showcase" id="linkShowcase">Work</a></li>
+      <li><a href="index.html#experience" id="linkJourney">Journey</a></li>
+      <li><a href="index.html#contact" id="linkContact">Connect</a></li>
+    </ul>
+    <a href="index.html#contact" class="btn btn-primary" id="navCTA">
+      <span>Get In Touch</span>
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+        <line x1="5" y1="12" x2="19" y2="12"></line>
+        <polyline points="12 5 19 12 12 19"></polyline>
+      </svg>
+    </a>
+    <div class="nav-toggle" id="navToggle">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+  </header>
+
+    <main>
+        <!-- Portfolio Grid Section -->
+        <section class="portfolio-section" style="padding-top: 140px;" aria-labelledby="section-title">
+            <div class="section-header">
+                <div class="title-wrapper">
+                    <div class="title-deco"><span class="deco-circle"></span><span class="deco-dot"></span></div><span class="sub-title">Category</span>
+                    <h1 id="section-title" class="section-title-text" style="color: #ffffff; font-family: var(--font-display); font-size: 3rem; font-weight: 800; letter-spacing: -0.03em; margin: 8px 0 12px 0;">Motion Graphics</h1>
+                    <p class="category-desc">Custom logo animations, cinematic 3D title sequences, and dynamic particle systems.</p>
+                </div>
+            </div>
+
+            <!-- Grid displaying Motion Graphics (16:9) -->
+            <div id="portfolio-grid" class="portfolio-grid" role="region" aria-live="polite">
+                <!-- Upcoming Placeholder 1 -->
+                <div class="project-card format-9-16 upcoming-placeholder reveal-on-scroll">
+                    <div class="media-container" aria-label="Upcoming Project Placeholder">
+                        <div class="placeholder-glow-content">
+                            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="placeholder-icon">
+                                <polygon points="23 7 16 12 23 17 23 7"></polygon>
+                                <rect x="1" y="5" width="15" height="14" rx="2" ry="2"></rect>
+                            </svg>
+                            <p>More Videos Coming Soon</p>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <div>
+                            <h3 class="project-title">Future Edit</h3>
+                            <p class="project-summary">Upcoming projects and custom edits showcase.</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+            <!-- Browse Categories Section (Banners Links) -->
+            <div class="category-banners-section" aria-labelledby="banners-heading" style="margin-top: 80px; padding-left: 0; padding-right: 0;">
+                <div class="section-header" style="margin-bottom: 40px; text-align: center;">
+                    <div class="title-wrapper">
+                        <div class="title-deco"><span class="deco-circle"></span><span class="deco-dot"></span></div><span class="sub-title">Portfolios</span>
+                        <h2 id="banners-heading" class="section-title-text">Browse Categories</h2>
+                    </div>
+                </div>
+                <div class="banners-grid">
+                    <div class="banners-col left-col">
+                        <!-- Banner 1: Reels -->
+                        <a href="reels.html" class="banner-card reveal-up">
+                            <img src="assets/thumb_fashion.png" alt="Reels Category Cover" class="banner-bg">
+                            <div class="banner-overlay"></div>
+                            <div class="banner-content">
+                                <span class="banner-subtitle">Explore 9:16 Video</span>
+                                <h3 class="banner-title">Reels</h3>
+                            </div>
+                        </a>
+                        <!-- Banner 5: Graphic Designs -->
+                        <a href="graphic-designs.html" class="banner-card reveal-up">
+                            <img src="assets/thumb_graphic.png" alt="Graphic Designs Category Cover" class="banner-bg">
+                            <div class="banner-overlay"></div>
+                            <div class="banner-content">
+                                <span class="banner-subtitle">Poster Art & Branding</span>
+                                <h3 class="banner-title">Graphic Designs</h3>
+                            </div>
+                        </a>
+                        <!-- Banner 7: Recipes -->
+                        <a href="recipes.html" class="banner-card reveal-up">
+                            <img src="assets/thumb_action.png" alt="Recipes Category Cover" class="banner-bg">
+                            <div class="banner-overlay"></div>
+                            <div class="banner-content">
+                                <span class="banner-subtitle">Cinematic Culinary</span>
+                                <h3 class="banner-title">Recipes</h3>
+                            </div>
+                        </a>
+                        <!-- Banner 8: Music Videos -->
+                        <a href="music-videos.html" class="banner-card reveal-up">
+                            <img src="assets/thumb_music_video.png" alt="Music Videos Category Cover" class="banner-bg">
+                            <div class="banner-overlay"></div>
+                            <div class="banner-content">
+                                <span class="banner-subtitle">Cinematic Music Visuals</span>
+                                <h3 class="banner-title">Music Videos</h3>
+                            </div>
+                        </a>
+
+                        <!-- Banner 10: AI Videos -->
+
+                        <a href="ai-videos.html" class="banner-card reveal-up">
+
+                            <img src="assets/thumb_cyberpunk.png" alt="AI Videos Category Cover" class="banner-bg">
+
+                            <div class="banner-overlay"></div>
+
+                            <div class="banner-content">
+
+                                <span class="banner-subtitle">Generative Cinematography</span>
+
+                                <h3 class="banner-title">AI Videos</h3>
+
+                            </div>
+
+                        </a>
+                    </div>
+                    <div class="banners-col right-col">
+                        <!-- Banner 2: Events -->
+                        <a href="events.html" class="banner-card reveal-up">
+                            <img src="assets/thumb_event.png" alt="Events Category Cover" class="banner-bg">
+                            <div class="banner-overlay"></div>
+                            <div class="banner-content">
+                                <span class="banner-subtitle">Concerts & Shows</span>
+                                <h3 class="banner-title">Events</h3>
+                            </div>
+                        </a>
+                        <!-- Banner 6: Reviews -->
+                        <a href="reviews.html" class="banner-card reveal-up">
+                            <img src="assets/thumb_cyberpunk.png" alt="Reviews Category Cover" class="banner-bg">
+                            <div class="banner-overlay"></div>
+                            <div class="banner-content">
+                                <span class="banner-subtitle">Gear & Tech Setup</span>
+                                <h3 class="banner-title">Reviews</h3>
+                            </div>
+                        </a>
+                        <!-- Banner 3: Motion Graphics -->
+                        <a href="motion-graphics.html" class="banner-card reveal-up">
+                            <img src="assets/thumb_mographics.png" alt="Motion Graphics Category Cover" class="banner-bg">
+                            <div class="banner-overlay"></div>
+                            <div class="banner-content">
+                                <span class="banner-subtitle">3D Sequences & VFX</span>
+                                <h3 class="banner-title">Motion Graphics</h3>
+                            </div>
+                        </a>
+                        <!-- Banner 4: Documentaries -->
+                        <a href="documentaries.html" class="banner-card reveal-up">
+                            <img src="assets/thumb_nature.png" alt="Documentaries Category Cover" class="banner-bg">
+                            <div class="banner-overlay"></div>
+                            <div class="banner-content">
+                                <span class="banner-subtitle">Narrative & Nature</span>
+                                <h3 class="banner-title">Documentaries</h3>
+                            </div>
+                        </a>
+                        <!-- Banner 9: Podcasts -->
+                        <a href="podcasts.html" class="banner-card reveal-up">
+                            <img src="assets/thumb_podcast.png" alt="Podcasts Category Cover" class="banner-bg">
+                            <div class="banner-overlay"></div>
+                            <div class="banner-content">
+                                <span class="banner-subtitle">Voice & Video Shows</span>
+                                <h3 class="banner-title">Podcasts</h3>
+                            </div>
+                        </a>
+                        <!-- Banner 11: Commercials -->
+                        <a href="commercials.html" class="banner-card reveal-up">
+                            <img src="assets/thumb_commercials.png" alt="Commercials Category Cover" class="banner-bg">
+                            <div class="banner-overlay"></div>
+                            <div class="banner-content">
+                                <span class="banner-subtitle">Brand Campaigns & Promos</span>
+                                <h3 class="banner-title">Commercials</h3>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="portfolio-footer">
+        <div class="footer-container">
+            <p class="footer-copy">&copy; 2026 Sandun Vidanage. All rights reserved. | Colombo, Sri Lanka</p>
+            <div class="footer-socials">
+                <a href="https://wa.me/94712663354" class="social-link" id="social-whatsapp" aria-label="WhatsApp" target="_blank" rel="noopener noreferrer">
+                    <svg viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946C.06 5.348 5.397.01 12.008.01c3.202.001 6.212 1.246 8.477 3.514 2.266 2.268 3.507 5.28 3.505 8.484-.004 6.657-5.34 11.997-11.953 11.997-2.005-.001-3.973-.5-5.739-1.453L0 24zm6.59-4.846c1.6.95 3.188 1.449 4.825 1.451 5.436 0 9.86-4.42 9.863-9.864.001-2.637-1.03-5.116-2.905-6.993C16.656 1.87 14.18 .84 11.54.84c-5.436 0-9.861 4.42-9.864 9.865 0 1.95.511 3.856 1.478 5.526l-.987 3.606 3.89-.997zm11.21-6.18c-.288-.144-1.699-.838-1.961-.933-.263-.096-.456-.144-.647.144-.19.287-.738.933-.905 1.124-.167.19-.335.215-.623.072-1.06-.53-1.87-.92-2.585-2.154-.188-.323-.016-.497.128-.641.13-.13.288-.3.432-.45.144-.15.192-.257.288-.43.096-.173.048-.324-.024-.468-.072-.144-.648-1.56-.888-2.136-.233-.56-.47-.482-.647-.49-.168-.009-.36-.009-.552-.009s-.504.072-.768.36c-.264.288-1.007.984-1.007 2.4 0 1.416 1.031 2.784 1.175 2.976.144.192 2.03 3.1 4.916 4.348.686.297 1.222.474 1.637.606.693.22 1.325.19 1.823.115.556-.083 1.699-.695 1.939-1.367.24-.672.24-1.248.168-1.368-.072-.12-.264-.192-.552-.336z"/>
+                    </svg>
+                </a>
+                <a href="https://www.linkedin.com/in/sandun-vidanage-3691291a3/" class="social-link" id="social-linkedin" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                        <rect x="2" y="9" width="4" height="12"></rect>
+                        <circle cx="4" cy="4" r="2"></circle>
+                    </svg>
+                </a>
+                <a href="https://www.instagram.com/sandun_vidanage/" class="social-link" id="social-instagram" aria-label="Instagram" target="_blank" rel="noopener noreferrer">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                        <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                        <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                    </svg>
+                </a>
+                <a href="https://www.facebook.com/sandun.lakshan.98" class="social-link" id="social-facebook" aria-label="Facebook" target="_blank" rel="noopener noreferrer">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+                    </svg>
+                </a>
+            </div>
+        </div>
+    </footer>
+  <!-- Advanced Cinema Mode Custom Video Modal -->
+  <div class="modal" id="videoModal">
+    <button class="modal-close" id="modalCloseBtn" aria-label="Close Cinema Player">&times;</button>
+    <div class="modal-container glass-panel">
+      <!-- Custom Video Player Panel -->
+      <div class="video-player-wrapper paused" id="videoPlayerWrapper">
+        <video class="main-video" id="modalVideo" src=""></video>
+        <iframe class="main-iframe" id="modalIframe" src="" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen style="display:none; width:100%; height:100%;"></iframe>
+        
+        <!-- Controls overlay -->
+        <div class="video-controls" id="videoControls">
+          <!-- Scrubber Timeline -->
+          <div class="video-timeline" id="videoTimeline">
+            <div class="timeline-progress" id="timelineProgress">
+              <div class="timeline-handle" id="timelineHandle"></div>
+            </div>
+          </div>
+          
+          <!-- Controls buttons row -->
+          <div class="controls-row">
+            <div class="controls-group">
+              <!-- Play / Pause -->
+              <button class="control-btn" id="playBtn" aria-label="Play">
+                <svg class="play-icon" width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                  <polygon points="5 3 19 12 5 21 5 3"></polygon>
+                </svg>
+                <svg class="pause-icon" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" style="display:none;">
+                  <rect x="6" y="4" width="4" height="16"></rect>
+                  <rect x="14" y="4" width="4" height="16"></rect>
+                </svg>
+              </button>
+
+              <!-- Mute / Volume -->
+              <button class="control-btn" id="muteBtn" aria-label="Mute">
+                <svg class="volume-up-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+                  <path d="M19.07 4.93a10 10 0 0 1 0 14.14M15.54 8.46a5 5 0 0 1 0 7.07"></path>
+                </svg>
+                <svg class="volume-mute-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:none;">
+                  <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+                  <line x1="23" y1="9" x2="17" y2="15"></line>
+                  <line x1="17" y1="9" x2="23" y2="15"></line>
+                </svg>
+              </button>
+
+              <!-- Volume range slider -->
+              <div class="volume-container">
+                <input type="range" class="volume-slider" id="volumeSlider" min="0" max="1" step="0.05" value="0.8" aria-label="Volume Control">
+              </div>
+
+              <!-- Time Counter -->
+              <div class="time-display" id="timeDisplay">0:00 / 0:00</div>
+            </div>
+
+            <div class="controls-group">
+              <!-- Playback Speed -->
+              <select class="speed-select" id="speedSelect" aria-label="Playback Speed">
+                <option value="0.5">0.5x</option>
+                <option value="0.75">0.75x</option>
+                <option value="1" selected>1.0x</option>
+                <option value="1.25">1.25x</option>
+                <option value="1.5">1.5x</option>
+                <option value="2">2.0x</option>
+              </select>
+
+              <!-- Fullscreen -->
+              <button class="control-btn" id="fullscreenBtn" aria-label="Fullscreen">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M8 3H5a2 2 0 0 0-2 2v3m18 0V5a2 2 0 0 0-2-2h-3m0 18h3a2 2 0 0 0 2-2v-3M3 16v3a2 2 0 0 0 2 2h3"></path>
+                </svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right Metadata Column -->
+      <div class="modal-info-panel" id="modalInfoPanel">
+        <span class="modal-category" id="modalCategory">Showreel</span>
+        <h2 class="modal-title" id="modalTitle">Official Editing Showreel</h2>
+        <p class="modal-desc" id="modalDesc">Compilation edit of various commercial and event pieces.</p>
+        
+        <div class="modal-meta-grid">
+          <div class="meta-item">
+            <h5>Client</h5>
+            <p id="modalClient">Independent Projects</p>
+          </div>
+          
+          <div class="meta-item">
+            <h5>Role</h5>
+            <p id="modalRole">Lead Editor & Color Corrector</p>
+          </div>
+        </div>
+
+        <div class="modal-tech-stack">
+          <h5>Pipeline Systems</h5>
+          <div class="tool-software" id="modalSoftwareTags">
+            <span class="software-tag">Premiere Pro</span>
+            <span class="software-tag">DaVinci Resolve</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+    <!-- Core Script -->
+    <script src="app.js?v=105"></script>
+</body>
+</html>
+
+
+
